@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="analyze">
+      <div class="hero">
+        <p class="eyebrow">Review Analyzer</p>
+        <h2>Fake review detector</h2>
+        <p class="subtitle">
+          Turn a wall of reviews into a quick trust summary.
+        </p>
+      </div>
+      <input
+        type="password"
+        name=""
+        id="groqkey"
+        placeholder="Enter your groq api key here " />
+      <p id="status-text"></p>
+      <button id="analyze">Analyze Reviews</button>
+      <button id="changekey" style="display: none">
+        Change API Key (groq)
+      </button>
+      <div id="result" class="result-panel" aria-live="polite">
+        <div class="empty-state">
+          <p class="empty-title">No analysis yet</p>
+          <p class="empty-copy">
+            Run the checker and I'll show a clean summary here.
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
